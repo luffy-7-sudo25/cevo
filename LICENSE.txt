@@ -1,0 +1,5 @@
+Copyright (c) 2026 Mohammad Yazan Hassanein. All rights reserved.
+
+The CEVO website code and design may not be copied, changed, published or reused without written permission from the author.
+
+Third-party material keeps its own licence: Tailwind CSS (MIT), the Inter font (SIL Open Font License), sign-in icons from simple-icons (CC0) and the photos (their photographers).
